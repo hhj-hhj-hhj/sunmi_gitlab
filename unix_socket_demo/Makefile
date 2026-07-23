@@ -1,0 +1,20 @@
+CC = gcc
+CFLAGS = -Wall -pthread
+
+TARGET_CLIENT = client
+TARGET_SERVER = server
+SRC_CLIENT = client.c
+SRC_SERVER = server.c
+
+.PHONY: all clean
+
+all: $(TARGET_CLIENT) $(TARGET_SERVER)
+
+$(TARGET_CLIENT): $(SRC_CLIENT)
+	$(CC) $(CFLAGS) -o $(TARGET_CLIENT) $(SRC_CLIENT)
+
+$(TARGET_SERVER): $(SRC_SERVER)
+	$(CC) $(CFLAGS) -o $(TARGET_SERVER) $(SRC_SERVER)
+
+clean:
+	rm -f $(TARGET_CLIENT) $(TARGET_SERVER)
