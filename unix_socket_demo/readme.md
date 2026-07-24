@@ -4,3 +4,5 @@
 
 server 主线程支持 `list` 打印已存储字符串，输入 `quit` 退出；
 当前为手写版本。
+
+其中`server.c->static int serv_listen(const char *name)` 和 `client.c->static int cli_conn(const char *name)`修改自 **《UNIX环境高级编程》** 17.2节。
