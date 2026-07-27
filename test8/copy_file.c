@@ -22,6 +22,10 @@ char *copy_file(const char *org_file) {
     /* 目录不变，文件名前添加 new_ */
     memcpy(new_file, org_file, dir_len);
     sprintf(new_file + dir_len, "new_%s", filename);
+    /* 文件名也改成小写 */
+    for (char *p = new_file + dir_len; *p; ++p) {
+        *p = tolower((unsigned char)*p);
+    }
 
     FILE *src = fopen(org_file, "r");
     if (src == NULL) {
