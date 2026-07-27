@@ -20,7 +20,7 @@ int main() {
     for (int i = 0; i < 10; i++) {
         int result = ADD(test_cases[i].a, test_cases[i].b);
         if (result == test_cases[i].expected) {
-            printf("Test case %d passed.\n", i + 1);
+            printf("Test case %d passed. ADD(%d, %d) = %d\n", i + 1, test_cases[i].a, test_cases[i].b, result);
         } else {
             printf("Test case %d failed: %d + %d = %d (expected %d)\n",
                    i + 1, test_cases[i].a, test_cases[i].b, result, test_cases[i].expected);
