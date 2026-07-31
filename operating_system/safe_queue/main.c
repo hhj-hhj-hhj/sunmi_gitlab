@@ -256,5 +256,7 @@ int main() {
 
     safe_queue_destroy(&queue);
     pthread_mutex_destroy(&drop_mutex);
+    pthread_mutex_destroy(&comsumed_mutex);
+    
     return 0;
 }
